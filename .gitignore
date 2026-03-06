@@ -1,0 +1,72 @@
+# ==================== 通用编译/运行产物 ====================
+# C/C++ 编译产物
+*.o               # 目标文件
+*.obj             # Windows 目标文件
+*.exe             # Windows 可执行文件
+*.out             # Linux/Mac 可执行文件
+*.dll             # 动态链接库
+*.so              # Linux 共享库
+*.dylib           # Mac 动态库
+core              # Linux 核心转储文件
+*.stackdump       # Windows 崩溃转储文件
+
+# Java 编译产物
+*.class           # 字节码文件
+*.jar             # 打包文件
+*.war             # Web 包
+target/           # Maven/Gradle 编译目录
+
+# Python 缓存文件
+__pycache__/      # 字节码缓存目录
+*.py[cod]         # 编译后的pyc/pyo文件
+*$py.class        # Python 2 字节码
+.pytest_cache/    # pytest 缓存
+.venv/            # 虚拟环境
+venv/             # 虚拟环境
+
+# ==================== 编辑器/IDE 配置文件 ====================
+# VS Code
+.vscode/          # 包含launch.json、settings.json等（如需共享配置可删除此行）
+*.code-workspace  # VS Code 工作区文件
+
+# JetBrains (CLion/IDEA等)
+.idea/            # IDE 配置目录
+*.iml             # 模块文件
+*.iws             # 工作区文件
+*.ipr             # 项目文件
+out/              # IDE 编译输出
+
+# Vim
+*.swp             # Vim 交换文件
+*.swo             # Vim 交换文件
+*.un~             # Vim 撤销文件
+.session.vim      # Vim 会话文件
+
+# Emacs
+*~                # Emacs 临时文件
+\#*\#             # Emacs 自动保存文件
+/.emacs.desktop   # Emacs 桌面文件
+/.emacs.desktop.lock
+*.elc             # Emacs 编译后的Lisp文件
+
+# ==================== 算法竞赛专用临时文件 ====================
+# 测试数据/输出
+/test/*.in        # 测试用例输入（如需提交测试用例可删除此行）
+/test/*.out       # 测试用例输出
+/test/*.ans       # 测试用例答案
+/test/*.log       # 测试日志
+/test/tmp/        # 测试临时目录
+
+# OJ目录临时文件（适配LuoGu等目录）
+/LuoGu/*.in       # 洛谷题目输入
+/LuoGu/*.out      # 洛谷题目输出
+/LuoGu/*.ans      # 洛谷题目答案
+/LuoGu/tmp/       # 洛谷临时目录
+/*/*.tmp          # 所有目录下的.tmp临时文件
+/*/*.temp         # 所有目录下的.temp临时文件
+
+# 其他临时文件
+*.bak             # 备份文件
+*.log             # 日志文件
+.DS_Store         # Mac 隐藏文件
+Thumbs.db         # Windows 缩略图缓存
